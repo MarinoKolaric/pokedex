@@ -1,17 +1,16 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
-      "@components": ["src/components"],
-      "@images": ["src/images"],
-      "@pages": ["src/pages"],
-      "@style": ["src/style"],
-      "@context": ["src/context"],
-      "@reducers": ["src/reducers"],
-      "@types": ["src/types"],
-      "@const": ["src/const"],
-      "@utils": ["src/utils"],
-      "@hooks": ["src/hooks"]
+      "@components": ["./src/components"],
+      "@images": ["./src/images"],
+      "@pages": ["./src/pages"],
+      "@style": ["./src/style"],
+      "@context": ["./src/context"],
+      "@reducers": ["./src/reducers"],
+      "@types": ["./src/types"],
+      "@const": ["./src/const"],
+      "@utils": ["./src/utils"],
+      "@hooks": ["./src/hooks"]
     }
   }
 }
